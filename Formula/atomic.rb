@@ -30,21 +30,21 @@ class Atomic < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/atomicdotdev/atomic/releases/download/v0.22.1/atomic-aarch64-apple-darwin.tar.gz"
-      sha256 "feb019b50dbabc8787bd9331b997ef426a1ddd0721fc5e2d3380bdd3450b47fe"
+      url "https://github.com/atomicdotdev/atomic/releases/download/v0.23.0/atomic-aarch64-apple-darwin.tar.gz"
+      sha256 "3d10e6ac11c0c8a333b9f1de92e0474b0a96804c37120aca2954cbf4be80080c"
     else
-      url "https://github.com/atomicdotdev/atomic/releases/download/v0.22.1/atomic-x86_64-apple-darwin.tar.gz"
-      sha256 "062cda7a1f24fa777fb57b24e1eed4f675790b37388107ea7c3cf2c57d3b9742"
+      url "https://github.com/atomicdotdev/atomic/releases/download/v0.23.0/atomic-x86_64-apple-darwin.tar.gz"
+      sha256 "f581fbd3d84cf925353851744ff36c427d090f1ec38bcc3f5f393d638a7829ff"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/atomicdotdev/atomic/releases/download/v0.22.1/atomic-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "069febed158694abf647d4a657fb98ace414393f60bad10fec84b19714eaffe0"
+      url "https://github.com/atomicdotdev/atomic/releases/download/v0.23.0/atomic-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "13e4d47e6764de46d1b12bbe478449b35b1d9e5d5242cdfdaab72e642e1cc696"
     else
-      url "https://github.com/atomicdotdev/atomic/releases/download/v0.22.1/atomic-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "859230daeb4e6c6558c78d7b87d721bc0a1ccc38c2dba83f179518d6ca17e34f"
+      url "https://github.com/atomicdotdev/atomic/releases/download/v0.23.0/atomic-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "674dabcc32cb808c2b84cf9b2cfa8c3a41501812f18fe849d27d5666c188e3a2"
     end
   end
 
